@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "display-sleep",
+	"version": "${version}",
+	"name": "Let My Display Sleep!",
+	"description": "This mod allows your screen to turn off while Minecraft is running",
+	"authors": [
+		"RedstoneDisorder"
+	],
+	"contact": {
+		"source": "https://github.com/RedstoneDisorder/LetMyDisplaySleep",
+		"issues": "https://github.com/RedstoneDisorder/LetMyDisplaySleep/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/display-sleep/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"redstonedisorder.displaysleep.LetMyDisplaySleep"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
