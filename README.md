@@ -1,6 +1,6 @@
 # Let My Display Sleep!
-
-(placeholder for badges)
+![Modrinth Downloads](https://img.shields.io/modrinth/dt/7A9o1cOK?logo=modrinth)
+![Modrinth Version](https://img.shields.io/modrinth/v/7A9o1cOK)
 
 A mod to let your display sleep again!
 
